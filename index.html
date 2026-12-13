@@ -68,11 +68,11 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="static/fontawesome/css/all.min.css"/>
-    <link rel="stylesheet" href="static/css/base.min.css?v=9"/>
-    <link rel="stylesheet" href="static/css/animations.min.css?v=9"/>
+    <link rel="stylesheet" href="static/css/base.min.css?v=12"/>
+    <link rel="stylesheet" href="static/css/animations.min.css?v=12"/>
 
-    <script src="static/js/index.min.js?v=9" defer></script>
-    <script src="static/js/scroll.min.js?v=9" defer></script>
+    <script src="static/js/index.min.js?v=12" defer></script>
+    <script src="static/js/scroll.min.js?v=12" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -352,6 +352,9 @@
                         <li><strong>8k+</strong> lines of Python</li>
                         <li><strong>469</strong> commits</li>
                     </ul>
+                    <div class="proj-more">
+                    <button class="more-btn line-toggle" type="button" aria-expanded="false" aria-controls="baboo-features" data-more="Key features" data-less="Key features"><i class="fa-solid fa-plus" aria-hidden="true"></i><span>Key features</span></button>
+                    <div class="collapse" id="baboo-features"><div>
                     <ul class="proj-features">
                         <li><i class="fa-solid fa-coins"></i><span><b>Economy &amp; shop:</b> wallet and bank, daily/weekly rewards, transfers capped by level, buy/sell/trade, and timed memberships that expire automatically.</span></li>
                         <li><i class="fa-solid fa-image"></i><span><b>Generated profile &amp; level cards:</b> rendered on the fly with Pillow using the user's avatar, chosen background, colour and icons.</span></li>
@@ -360,6 +363,8 @@
                         <li><i class="fa-solid fa-database"></i><span><b>Cloud MySQL backend:</b> a cloud-hosted database managed through phpMyAdmin, reached through a pooled connection layer with a small schema builder. Cooldowns are stored there so they survive restarts.</span></li>
                         <li><i class="fa-solid fa-server"></i><span><b>DigitalOcean deployment:</b> runs on a DigitalOcean server as two systemd services, the bot plus a background worker that removes expired membership roles every 6 hours.</span></li>
                     </ul>
+                    </div></div>
+                    </div>
                     <ul class="chips"><li class="chip">Python</li><li class="chip">py-cord</li><li class="chip">MySQL</li><li class="chip">Pillow</li><li class="chip">phpMyAdmin</li><li class="chip">asyncio</li><li class="chip">systemd</li><li class="chip">DigitalOcean</li><li class="chip">ETL</li><li class="chip">Performance Tuning</li><li class="chip">Git</li></ul>
                 </article>
                 <article class="card spot lift proj reveal">
